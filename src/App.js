@@ -114,6 +114,7 @@ import ArticleRenovationHiverTravaux2026 from './Article-renovation-hiver-travau
 import ArticleRenovationIndivision2026 from './Article-renovation-energetique-indivision-aides-2026';
 import ArticleContesterDpeErrone2026 from './Article-contester-dpe-errone-recours-contre-expertise-2026';
 import ArticleHeritagePassoireThermique2026 from './Article-heritage-passoire-thermique-succession-aides-2026';
+import ArticlePlanElectrificationPac2027 from './Article-plan-electrification-pac-guichet-unique-2027';
 import './App.css';
 
 function App() {
@@ -262,6 +263,7 @@ function App() {
       <Route path="/blog/renovation-energetique-indivision-aides-2026" element={<ArticleRenovationIndivision2026 />} />
       <Route path="/blog/contester-dpe-errone-recours-contre-expertise-2026" element={<ArticleContesterDpeErrone2026 />} />
       <Route path="/blog/heritage-passoire-thermique-succession-aides-2026" element={<ArticleHeritagePassoireThermique2026 />} />
+      <Route path="/blog/plan-electrification-pac-guichet-unique-2027" element={<ArticlePlanElectrificationPac2027 />} />
     </Routes>
   );
 }
