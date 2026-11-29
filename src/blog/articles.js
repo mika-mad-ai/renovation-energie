@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "plan-electrification-pac-guichet-unique-2027",
+    title: "Plan d'électrification phase 2 : guichet unique PAC et nouvelles aides au chauffage en 2027",
+    excerpt: "À partir du 1er janvier 2027, MaPrimeRénov' cesse de financer les PAC en geste unique. Un guichet unique CEE prend le relais avec des aides de 4 200 à 11 500 € et un versement accéléré.",
+    tag: "Aides",
+    date: "29 nov. 2026",
+    image: "/blog/plan-electrification-pac-guichet-unique-2027.jpg",
+    alt: "Pompe à chaleur air/eau installée sur une maison individuelle — plan d'électrification 2027",
+  },
+  {
     slug: "heritage-passoire-thermique-succession-aides-2026",
     title: "Hériter d'une passoire thermique : obligations, options et aides disponibles en 2026",
     excerpt: "Vous héritez d'un logement classé F ou G ? Découvrez vos obligations réelles, les délais à respecter, et comment bénéficier de MaPrimeRénov', des CEE et de l'éco-PTZ en tant qu'héritier en 2026.",
