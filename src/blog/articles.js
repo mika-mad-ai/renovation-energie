@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "deficit-foncier-21400-decret-novembre-2026-conditions-dpe",
+    title: "Déficit foncier 21 400 € : le décret du 20 novembre 2026 précise les conditions DPE",
+    excerpt: "Deux DPE obligatoires, saut de classe jusqu'à D minimum, risque de reprise fiscale : le décret n° 2026-1062 du 17 novembre 2026 détaille les conditions précises du plafond doublé pour les propriétaires bailleurs.",
+    tag: "Fiscalité",
+    date: "30 nov. 2026",
+    image: "/blog/deficit-foncier-21400-decret-novembre-2026-conditions-dpe.jpg",
+    alt: "Propriétaire bailleur consultant un DPE et des documents fiscaux pour la rénovation énergétique",
+  },
+  {
     slug: "plan-electrification-pac-guichet-unique-2027",
     title: "Plan d'électrification phase 2 : guichet unique PAC et nouvelles aides au chauffage en 2027",
     excerpt: "À partir du 1er janvier 2027, MaPrimeRénov' cesse de financer les PAC en geste unique. Un guichet unique CEE prend le relais avec des aides de 4 200 à 11 500 € et un versement accéléré.",

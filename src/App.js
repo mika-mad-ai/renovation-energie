@@ -114,6 +114,7 @@ import ArticleRenovationIndivision2026 from './Article-renovation-energetique-in
 import ArticleContesterDpeErrone2026 from './Article-contester-dpe-errone-recours-contre-expertise-2026';
 import ArticleHeritagePassoireThermique2026 from './Article-heritage-passoire-thermique-succession-aides-2026';
 import ArticlePlanElectrificationPac2027 from './Article-plan-electrification-pac-guichet-unique-2027';
+import ArticleDeficitFoncierDecretNovembre2026 from './Article-deficit-foncier-21400-decret-novembre-2026-conditions-dpe';
 import './App.css';
 
 function App() {
@@ -262,6 +263,7 @@ function App() {
       <Route path="/blog/contester-dpe-errone-recours-contre-expertise-2026" element={<ArticleContesterDpeErrone2026 />} />
       <Route path="/blog/heritage-passoire-thermique-succession-aides-2026" element={<ArticleHeritagePassoireThermique2026 />} />
       <Route path="/blog/plan-electrification-pac-guichet-unique-2027" element={<ArticlePlanElectrificationPac2027 />} />
+      <Route path="/blog/deficit-foncier-21400-decret-novembre-2026-conditions-dpe" element={<ArticleDeficitFoncierDecretNovembre2026 />} />
     </Routes>
   );
 }
