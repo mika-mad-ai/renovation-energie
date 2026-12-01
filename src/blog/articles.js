@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "declaration-impots-renovation-energetique-2026-2027",
+    title: "Rénovation énergétique et impôts 2026-2027 : quoi déclarer, quoi optimiser avant le 31 décembre",
+    excerpt: "Déficit foncier doublé à 21 400 €, aides non imposables, TVA 5,5 % : le guide complet pour optimiser votre déclaration fiscale après des travaux de rénovation et ce que vous devez faire avant le 31 décembre 2026.",
+    tag: "Fiscalité",
+    date: "1er déc. 2026",
+    image: "/blog/declaration-impots-renovation-energetique-2026-2027.jpg",
+    alt: "Propriétaire consultant ses documents fiscaux et factures de travaux de rénovation énergétique",
+  },
+  {
     slug: "deficit-foncier-21400-decret-novembre-2026-conditions-dpe",
     title: "Déficit foncier 21 400 € : le décret du 20 novembre 2026 précise les conditions DPE",
     excerpt: "Deux DPE obligatoires, saut de classe jusqu'à D minimum, risque de reprise fiscale : le décret n° 2026-1062 du 17 novembre 2026 détaille les conditions précises du plafond doublé pour les propriétaires bailleurs.",
