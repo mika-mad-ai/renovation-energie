@@ -116,6 +116,7 @@ import ArticleHeritagePassoireThermique2026 from './Article-heritage-passoire-th
 import ArticlePlanElectrificationPac2027 from './Article-plan-electrification-pac-guichet-unique-2027';
 import ArticleDeficitFoncierDecretNovembre2026 from './Article-deficit-foncier-21400-decret-novembre-2026-conditions-dpe';
 import ArticleDeclarationImpotsRenovation20262027 from './Article-declaration-impots-renovation-energetique-2026-2027';
+import ArticleIsolationCopulageChaufMPR2027 from './Article-isolation-couplage-chauffage-maprimerenov-2027';
 import './App.css';
 
 function App() {
@@ -266,6 +267,7 @@ function App() {
       <Route path="/blog/plan-electrification-pac-guichet-unique-2027" element={<ArticlePlanElectrificationPac2027 />} />
       <Route path="/blog/deficit-foncier-21400-decret-novembre-2026-conditions-dpe" element={<ArticleDeficitFoncierDecretNovembre2026 />} />
       <Route path="/blog/declaration-impots-renovation-energetique-2026-2027" element={<ArticleDeclarationImpotsRenovation20262027 />} />
+      <Route path="/blog/isolation-couplage-chauffage-maprimerenov-2027" element={<ArticleIsolationCopulageChaufMPR2027 />} />
     </Routes>
   );
 }
