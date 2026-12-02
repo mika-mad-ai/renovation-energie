@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "isolation-couplage-chauffage-maprimerenov-2027",
+    title: "Isolation + chauffage couplés : la nouvelle règle MaPrimeRénov' dès le 1er janvier 2027",
+    excerpt: "À partir du 1er janvier 2027, MaPrimeRénov' ne financera plus l'isolation seule en maison individuelle : les travaux devront être couplés à un changement de chauffage. Ce qui change, les alternatives (CEE, éco-PTZ), et pourquoi agir avant le 31 décembre 2026.",
+    tag: "Aides",
+    date: "2 déc. 2026",
+    image: "/blog/isolation-couplage-chauffage-maprimerenov-2027.jpg",
+    alt: "Artisan posant de l'isolant dans des combles perdus lors d'une rénovation énergétique",
+  },
+  {
     slug: "declaration-impots-renovation-energetique-2026-2027",
     title: "Rénovation énergétique et impôts 2026-2027 : quoi déclarer, quoi optimiser avant le 31 décembre",
     excerpt: "Déficit foncier doublé à 21 400 €, aides non imposables, TVA 5,5 % : le guide complet pour optimiser votre déclaration fiscale après des travaux de rénovation et ce que vous devez faire avant le 31 décembre 2026.",
