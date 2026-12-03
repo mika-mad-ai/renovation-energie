@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "cet-prime-cee-x7-fin-decembre-2026",
+    title: "Chauffe-eau thermodynamique : la prime CEE × 7 s'arrête le 31 décembre 2026",
+    excerpt: "Depuis le 1er septembre 2026, la prime CEE pour le chauffe-eau thermodynamique est multipliée par 7 pour les ménages modestes (×4 pour les autres). Cette bonification exceptionnelle ferme le 31 décembre : voici comment en profiter avant la date limite.",
+    tag: "Aides",
+    date: "3 déc. 2026",
+    image: "/blog/cet-prime-cee-x7-fin-decembre-2026.jpg",
+    alt: "Chauffe-eau thermodynamique installé dans une buanderie — prime CEE multipliée par 7 jusqu'au 31 décembre 2026",
+  },
+  {
     slug: "isolation-couplage-chauffage-maprimerenov-2027",
     title: "Isolation + chauffage couplés : la nouvelle règle MaPrimeRénov' dès le 1er janvier 2027",
     excerpt: "À partir du 1er janvier 2027, MaPrimeRénov' ne financera plus l'isolation seule en maison individuelle : les travaux devront être couplés à un changement de chauffage. Ce qui change, les alternatives (CEE, éco-PTZ), et pourquoi agir avant le 31 décembre 2026.",
