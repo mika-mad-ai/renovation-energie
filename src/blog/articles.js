@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "renovation-energetique-sci-aides-2026",
+    title: "SCI et rénovation énergétique : MaPrimeRénov', CEE, éco-PTZ — ce qui est accessible en 2026",
+    excerpt: "Votre logement est détenu en SCI ? MaPrimeRénov' est fermée aux sociétés, mais les CEE, la TVA à 5,5 %, l'éco-PTZ (SCI à l'IR) et le déficit foncier majoré à 21 400 € restent mobilisables. Le guide complet 2026.",
+    tag: "Fiscalité",
+    date: "4 déc. 2026",
+    image: "/blog/renovation-energetique-sci-aides-2026.jpg",
+    alt: "Maison en location détenue par une SCI — rénovation énergétique et aides disponibles 2026",
+  },
+  {
     slug: "cet-prime-cee-x7-fin-decembre-2026",
     title: "Chauffe-eau thermodynamique : la prime CEE × 7 s'arrête le 31 décembre 2026",
     excerpt: "Depuis le 1er septembre 2026, la prime CEE pour le chauffe-eau thermodynamique est multipliée par 7 pour les ménages modestes (×4 pour les autres). Cette bonification exceptionnelle ferme le 31 décembre : voici comment en profiter avant la date limite.",
