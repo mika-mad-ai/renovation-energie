@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "loc-avantages-2026-2027-bailleur-impots",
+    title: "Loc'Avantages 2026-2027 : réduire ses impôts jusqu'à 65 % en louant à loyer modéré",
+    excerpt: "En échange d'un loyer modéré et d'une convention Anah, Loc'Avantages permet aux propriétaires bailleurs de déduire 15 % à 65 % des loyers de leur impôt. Conditions, niveaux et lien avec la rénovation énergétique.",
+    tag: "Fiscalité",
+    date: "5 déc. 2026",
+    image: "/blog/loc-avantages-2026-2027-bailleur-impots.jpg",
+    alt: "Propriétaire bailleur signataire d'une convention Anah Loc'Avantages devant une maison rénovée",
+  },
+  {
     slug: "renovation-energetique-sci-aides-2026",
     title: "SCI et rénovation énergétique : MaPrimeRénov', CEE, éco-PTZ — ce qui est accessible en 2026",
     excerpt: "Votre logement est détenu en SCI ? MaPrimeRénov' est fermée aux sociétés, mais les CEE, la TVA à 5,5 %, l'éco-PTZ (SCI à l'IR) et le déficit foncier majoré à 21 400 € restent mobilisables. Le guide complet 2026.",
