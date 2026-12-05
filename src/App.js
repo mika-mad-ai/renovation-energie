@@ -119,6 +119,7 @@ import ArticleDeclarationImpotsRenovation20262027 from './Article-declaration-im
 import ArticleIsolationCopulageChaufMPR2027 from './Article-isolation-couplage-chauffage-maprimerenov-2027';
 import ArticleCetPrimeCeeX7FinDecembre2026 from './Article-cet-prime-cee-x7-fin-decembre-2026';
 import ArticleRenovationEnergSci2026 from './Article-renovation-energetique-sci-aides-2026';
+import ArticleLocAvantages20262027 from './Article-loc-avantages-2026-2027-bailleur-impots';
 import './App.css';
 
 function App() {
@@ -272,6 +273,7 @@ function App() {
       <Route path="/blog/isolation-couplage-chauffage-maprimerenov-2027" element={<ArticleIsolationCopulageChaufMPR2027 />} />
       <Route path="/blog/cet-prime-cee-x7-fin-decembre-2026" element={<ArticleCetPrimeCeeX7FinDecembre2026 />} />
       <Route path="/blog/renovation-energetique-sci-aides-2026" element={<ArticleRenovationEnergSci2026 />} />
+      <Route path="/blog/loc-avantages-2026-2027-bailleur-impots" element={<ArticleLocAvantages20262027 />} />
     </Routes>
   );
 }
