@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "non-cumul-maprimerenov-leasing-pac-decret-decembre-2026",
+    title: "Non-cumul MaPrimeRénov' et leasing social PAC : le décret de décembre 2026 expliqué",
+    excerpt: "Un décret publié au Journal officiel début décembre 2026 interdit de cumuler MaPrimeRénov' « par geste » avec les offres intégrées de PAC sélectionnées par l'ADEME. Qui est concerné et ce qui reste possible.",
+    tag: "Aides",
+    date: "6 déc. 2026",
+    image: "/blog/non-cumul-maprimerenov-leasing-pac-decret-decembre-2026.jpg",
+    alt: "Pompe à chaleur air/eau installée devant une maison individuelle",
+  },
+  {
     slug: "loc-avantages-2026-2027-bailleur-impots",
     title: "Loc'Avantages 2026-2027 : réduire ses impôts jusqu'à 65 % en louant à loyer modéré",
     excerpt: "En échange d'un loyer modéré et d'une convention Anah, Loc'Avantages permet aux propriétaires bailleurs de déduire 15 % à 65 % des loyers de leur impôt. Conditions, niveaux et lien avec la rénovation énergétique.",
