@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "sous-traitance-rge-facturation-2027",
+    title: "Sous-traitance RGE 2027 : c'est l'entreprise qui vous facture qui doit être qualifiée",
+    excerpt: "Dès le 1er janvier 2027, l'entreprise qui émet votre facture devra obligatoirement être RGE, même si elle sous-traite les travaux. Comment vérifier votre artisan et sécuriser vos aides MaPrimeRénov' et CEE.",
+    tag: "Travaux",
+    date: "7 déc. 2026",
+    image: "/blog/sous-traitance-rge-facturation-2027.jpg",
+    alt: "Artisan RGE réalisant des travaux d'isolation dans une maison individuelle",
+  },
+  {
     slug: "non-cumul-maprimerenov-leasing-pac-decret-decembre-2026",
     title: "Non-cumul MaPrimeRénov' et leasing social PAC : le décret de décembre 2026 expliqué",
     excerpt: "Un décret publié au Journal officiel début décembre 2026 interdit de cumuler MaPrimeRénov' « par geste » avec les offres intégrées de PAC sélectionnées par l'ADEME. Qui est concerné et ce qui reste possible.",
