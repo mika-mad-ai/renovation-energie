@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "denormandie-2027-investir-renover-ancien-guide",
+    title: "Dispositif Denormandie 2027 : investir dans l'ancien rénové pour défiscaliser",
+    excerpt: "Seule réduction d'impôt encore active pour l'investissement locatif dans l'ancien, le Denormandie court jusqu'au 31 décembre 2027 — et peut être prolongé jusqu'en 2028. Conditions, travaux obligatoires, avantages fiscaux : le guide complet.",
+    tag: "Fiscalité",
+    date: "8 déc. 2026",
+    image: "/blog/denormandie-2027-investir-renover-ancien-guide.jpg",
+    alt: "Immeuble ancien en centre-ville rénové dans le cadre du dispositif Denormandie",
+  },
+  {
     slug: "sous-traitance-rge-facturation-2027",
     title: "Sous-traitance RGE 2027 : c'est l'entreprise qui vous facture qui doit être qualifiée",
     excerpt: "Dès le 1er janvier 2027, l'entreprise qui émet votre facture devra obligatoirement être RGE, même si elle sous-traite les travaux. Comment vérifier votre artisan et sécuriser vos aides MaPrimeRénov' et CEE.",
