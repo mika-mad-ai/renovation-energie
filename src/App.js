@@ -124,6 +124,7 @@ import ArticleLocAvantages20262027 from './Article-loc-avantages-2026-2027-baill
 import ArticleNonCumulMaPrimeRenovLeasingPac from './Article-non-cumul-maprimerenov-leasing-pac-decret-decembre-2026';
 import ArticleSousTraitanceRgeFact2027 from './Article-sous-traitance-rge-facturation-2027';
 import ArticleDenormandie2027 from './Article-denormandie-2027-investir-renover-ancien-guide';
+import ArticleUsufruitNuPropMPR2026 from './Article-usufruit-nu-proprietaire-maprimerenov-2026';
 import './App.css';
 
 function App() {
@@ -282,6 +283,7 @@ function App() {
       <Route path="/blog/non-cumul-maprimerenov-leasing-pac-decret-decembre-2026" element={<ArticleNonCumulMaPrimeRenovLeasingPac />} />
       <Route path="/blog/sous-traitance-rge-facturation-2027" element={<ArticleSousTraitanceRgeFact2027 />} />
       <Route path="/blog/denormandie-2027-investir-renover-ancien-guide" element={<ArticleDenormandie2027 />} />
+      <Route path="/blog/usufruit-nu-proprietaire-maprimerenov-2026" element={<ArticleUsufruitNuPropMPR2026 />} />
     </Routes>
   );
 }
