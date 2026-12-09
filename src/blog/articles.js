@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "usufruit-nu-proprietaire-maprimerenov-2026",
+    title: "Usufruit et nu-propriété : qui bénéficie de MaPrimeRénov' et des aides de rénovation en 2026 ?",
+    excerpt: "Logement démembré (donation, succession, viager) : c'est l'usufruitier, et non le nu-propriétaire, qui peut demander MaPrimeRénov'. Guide complet sur les règles, le revenu pris en compte et les autres aides accessibles (CEE, éco-PTZ, TVA 5,5 %).",
+    tag: "Aides",
+    date: "9 déc. 2026",
+    image: "/blog/usufruit-nu-proprietaire-maprimerenov-2026.jpg",
+    alt: "Document notarial et DPE posés sur une table, illustrant le démembrement de propriété",
+  },
+  {
     slug: "denormandie-2027-investir-renover-ancien-guide",
     title: "Dispositif Denormandie 2027 : investir dans l'ancien rénové pour défiscaliser",
     excerpt: "Seule réduction d'impôt encore active pour l'investissement locatif dans l'ancien, le Denormandie court jusqu'au 31 décembre 2027 — et peut être prolongé jusqu'en 2028. Conditions, travaux obligatoires, avantages fiscaux : le guide complet.",
