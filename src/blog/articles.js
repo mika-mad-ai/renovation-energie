@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "eco-ptz-2027-financement-renovation-apres-maprimerenov",
+    title: "Éco-PTZ 2027 : votre prêt sans intérêts face aux coupes de MaPrimeRénov'",
+    excerpt: "MaPrimeRénov' par geste réduite, PAC vers les CEE : en 2027, l'éco-PTZ devient le pilier du financement de la rénovation. Jusqu'à 50 000 € sans intérêts, sans conditions de revenus — guide complet après le vote du Sénat du 9 décembre 2026.",
+    tag: "Financement",
+    date: "10 déc. 2026",
+    image: "/blog/eco-ptz-2027-financement-renovation-apres-maprimerenov.jpg",
+    alt: "Maison rénovée — éco-PTZ 2027, prêt à taux zéro financement rénovation énergétique",
+  },
+  {
     slug: "usufruit-nu-proprietaire-maprimerenov-2026",
     title: "Usufruit et nu-propriété : qui bénéficie de MaPrimeRénov' et des aides de rénovation en 2026 ?",
     excerpt: "Logement démembré (donation, succession, viager) : c'est l'usufruitier, et non le nu-propriétaire, qui peut demander MaPrimeRénov'. Guide complet sur les règles, le revenu pris en compte et les autres aides accessibles (CEE, éco-PTZ, TVA 5,5 %).",
