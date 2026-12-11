@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "maprimerenov-par-geste-fin-decembre-2026-que-faire",
+    title: "MaPrimeRénov' par geste : fin le 31 décembre 2026 — votre dossier est-il protégé ?",
+    excerpt: "Le parcours par geste de MaPrimeRénov' ferme au 31 décembre 2026. Dossier en cours, devis signé ou chantier prévu en 2027 : ce que vous devez faire en urgence et les alternatives disponibles.",
+    tag: "Aides",
+    date: "11 déc. 2026",
+    image: "/blog/maprimerenov-par-geste-fin-decembre-2026-que-faire.jpg",
+    alt: "Travaux d'isolation — MaPrimeRénov' par geste fin décembre 2026",
+  },
+  {
     slug: "eco-ptz-2027-financement-renovation-apres-maprimerenov",
     title: "Éco-PTZ 2027 : votre prêt sans intérêts face aux coupes de MaPrimeRénov'",
     excerpt: "MaPrimeRénov' par geste réduite, PAC vers les CEE : en 2027, l'éco-PTZ devient le pilier du financement de la rénovation. Jusqu'à 50 000 € sans intérêts, sans conditions de revenus — guide complet après le vote du Sénat du 9 décembre 2026.",
