@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "borne-recharge-voiture-electrique-domicile-cee-2027",
+    title: "Borne de recharge à domicile en 2027 : 500 € de prime CEE et TVA réduite",
+    excerpt: "Dès janvier 2027, une prime CEE de 500 € sera versée pour toute borne pilotable installée en maison individuelle. TVA à 5,5 % dès aujourd'hui : découvrez comment en profiter.",
+    tag: "Équipement",
+    date: "12 déc. 2026",
+    image: "/blog/borne-recharge-voiture-electrique-domicile-cee-2027.jpg",
+    alt: "Maison individuelle moderne équipée d'une borne de recharge pour voiture électrique",
+  },
+  {
     slug: "maprimerenov-par-geste-fin-decembre-2026-que-faire",
     title: "MaPrimeRénov' par geste : fin le 31 décembre 2026 — votre dossier est-il protégé ?",
     excerpt: "Le parcours par geste de MaPrimeRénov' ferme au 31 décembre 2026. Dossier en cours, devis signé ou chantier prévu en 2027 : ce que vous devez faire en urgence et les alternatives disponibles.",
