@@ -126,6 +126,7 @@ import ArticleDenormandie2027 from './Article-denormandie-2027-investir-renover-
 import ArticleUsufruitNuPropMPR2026 from './Article-usufruit-nu-proprietaire-maprimerenov-2026';
 import ArticleEcoPtz2027FinancementApresMaprimerenov from './Article-eco-ptz-2027-financement-renovation-apres-maprimerenov';
 import ArticleMaPrimeRenovParGesteFin2026 from './Article-maprimerenov-par-geste-fin-decembre-2026-que-faire';
+import ArticleBorneRechargeVE2027 from './Article-borne-recharge-voiture-electrique-domicile-cee-2027';
 import './App.css';
 
 function App() {
@@ -286,6 +287,7 @@ function App() {
       <Route path="/blog/usufruit-nu-proprietaire-maprimerenov-2026" element={<ArticleUsufruitNuPropMPR2026 />} />
       <Route path="/blog/eco-ptz-2027-financement-renovation-apres-maprimerenov" element={<ArticleEcoPtz2027FinancementApresMaprimerenov />} />
       <Route path="/blog/maprimerenov-par-geste-fin-decembre-2026-que-faire" element={<ArticleMaPrimeRenovParGesteFin2026 />} />
+      <Route path="/blog/borne-recharge-voiture-electrique-domicile-cee-2027" element={<ArticleBorneRechargeVE2027 />} />
     </Routes>
   );
 }
