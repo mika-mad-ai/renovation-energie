@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "primo-accedant-renovation-energetique-achat-travaux-2026",
+    title: "Primo-accédant et rénovation énergétique : financer l'achat et les travaux en même temps en 2026",
+    excerpt: "PTZ dans l'ancien, éco-PTZ jusqu'à 50 000 €, MaPrimeRénov' et CEE : comment un primo-accédant peut acheter une passoire thermique à prix réduit et la rénover sans se ruiner.",
+    tag: "Financement",
+    date: "13 déc. 2026",
+    image: "/blog/primo-accedant-renovation-energetique-achat-travaux-2026.jpg",
+    alt: "Couple de primo-accédants devant une maison ancienne à rénover, tenant un trousseau de clés",
+  },
+  {
     slug: "borne-recharge-voiture-electrique-domicile-cee-2027",
     title: "Borne de recharge à domicile en 2027 : 500 € de prime CEE et TVA réduite",
     excerpt: "Dès janvier 2027, une prime CEE de 500 € sera versée pour toute borne pilotable installée en maison individuelle. TVA à 5,5 % dès aujourd'hui : découvrez comment en profiter.",
