@@ -129,6 +129,7 @@ import ArticleEcoPtz2027FinancementApresMaprimerenov from './Article-eco-ptz-202
 import ArticleMaPrimeRenovParGesteFin2026 from './Article-maprimerenov-par-geste-fin-decembre-2026-que-faire';
 import ArticleBorneRechargeVE2027 from './Article-borne-recharge-voiture-electrique-domicile-cee-2027';
 import ArticlePrimoAccedantRenovation2026 from './Article-primo-accedant-renovation-energetique-achat-travaux-2026';
+import ArticlePacGrandFroid20262027 from './Article-pompe-a-chaleur-grand-froid-hiver-2026-2027';
 import './App.css';
 
 function App() {
@@ -292,6 +293,7 @@ function App() {
       <Route path="/blog/maprimerenov-par-geste-fin-decembre-2026-que-faire" element={<ArticleMaPrimeRenovParGesteFin2026 />} />
       <Route path="/blog/borne-recharge-voiture-electrique-domicile-cee-2027" element={<ArticleBorneRechargeVE2027 />} />
       <Route path="/blog/primo-accedant-renovation-energetique-achat-travaux-2026" element={<ArticlePrimoAccedantRenovation2026 />} />
+      <Route path="/blog/pompe-a-chaleur-grand-froid-hiver-2026-2027" element={<ArticlePacGrandFroid20262027 />} />
     </Routes>
   );
 }
