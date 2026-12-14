@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "pompe-a-chaleur-grand-froid-hiver-2026-2027",
+    title: "Pompe à chaleur par grand froid : comprendre, optimiser et ne pas paniquer quand il gèle",
+    excerpt: "COP qui chute, cycle de dégivrage, vapeur blanche, résistance d'appoint : tout ce qui se passe vraiment dans votre PAC quand les températures descendent sous −5 °C, et les gestes pour passer l'hiver sans sur-consommation.",
+    tag: "Chauffage",
+    date: "14 déc. 2026",
+    image: "/blog/pompe-a-chaleur-grand-froid-hiver-2026-2027.jpg",
+    alt: "Unité extérieure de pompe à chaleur couverte de givre en hiver par grand froid",
+  },
+  {
     slug: "primo-accedant-renovation-energetique-achat-travaux-2026",
     title: "Primo-accédant et rénovation énergétique : financer l'achat et les travaux en même temps en 2026",
     excerpt: "PTZ dans l'ancien, éco-PTZ jusqu'à 50 000 €, MaPrimeRénov' et CEE : comment un primo-accédant peut acheter une passoire thermique à prix réduit et la rénover sans se ruiner.",
