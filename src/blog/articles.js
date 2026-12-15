@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "passoires-fg-sursis-location-senat-decembre-2026",
+    title: "Passoires F et G : interdiction de louer, sursis parlementaire — ce que les bailleurs doivent retenir en décembre 2026",
+    excerpt: "L'Assemblée a voté en novembre la suppression de l'interdiction de louer les passoires, puis une commission l'a rétablie avec un sursis en décembre. Le Sénat examine le texte depuis le 15 décembre : état des lieux pour tout bailleur avec un logement F ou G.",
+    tag: "Location",
+    date: "15 déc. 2026",
+    image: "/blog/passoires-fg-sursis-location-senat-decembre-2026.jpg",
+    alt: "Étiquette DPE classement énergétique F et G passoire thermique bailleur",
+  },
+  {
     slug: "pompe-a-chaleur-grand-froid-hiver-2026-2027",
     title: "Pompe à chaleur par grand froid : comprendre, optimiser et ne pas paniquer quand il gèle",
     excerpt: "COP qui chute, cycle de dégivrage, vapeur blanche, résistance d'appoint : tout ce qui se passe vraiment dans votre PAC quand les températures descendent sous −5 °C, et les gestes pour passer l'hiver sans sur-consommation.",
