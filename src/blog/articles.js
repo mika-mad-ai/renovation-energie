@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "coup-de-pouce-cee-pac-nouveau-bareme-decembre-2026",
+    title: "Nouveau barème Coup de pouce CEE pompe à chaleur : ce qui change au 11 décembre 2026",
+    excerpt: "Un arrêté du 8 décembre 2026 relève la prime Coup de pouce CEE pour les PAC air/eau et géothermiques, en compensation de la fin de MaPrimeRénov' par geste. Montants, conditions et démarches pour en profiter dès janvier 2027.",
+    tag: "Aides",
+    date: "16 déc. 2026",
+    image: "/blog/coup-de-pouce-cee-pac-nouveau-bareme-decembre-2026.jpg",
+    alt: "Unité extérieure de pompe à chaleur air-eau installée sur une maison individuelle",
+  },
+  {
     slug: "passoires-fg-sursis-location-senat-decembre-2026",
     title: "Passoires F et G : interdiction de louer, sursis parlementaire — ce que les bailleurs doivent retenir en décembre 2026",
     excerpt: "L'Assemblée a voté en novembre la suppression de l'interdiction de louer les passoires, puis une commission l'a rétablie avec un sursis en décembre. Le Sénat examine le texte depuis le 15 décembre : état des lieux pour tout bailleur avec un logement F ou G.",
