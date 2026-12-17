@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "comprendre-audit-energetique-scenarios-travaux-2027",
+    title: "Comprendre son audit énergétique : lire les scénarios de travaux et construire son plan de financement en 2027",
+    excerpt: "Vous avez reçu un rapport d'audit énergétique et ne savez pas quoi en faire ? Guide pratique pour déchiffrer les scénarios, prioriser les travaux et mobiliser MaPrimeRénov' ampleur, CEE et éco-PTZ en 2027.",
+    tag: "Guide pratique",
+    date: "17 déc. 2026",
+    image: "/blog/comprendre-audit-energetique-scenarios-travaux-2027.jpg",
+    alt: "Professionnel qualifié réalisant un audit énergétique dans une maison individuelle pour préparer un plan de travaux",
+  },
+  {
     slug: "coup-de-pouce-cee-pac-nouveau-bareme-decembre-2026",
     title: "Nouveau barème Coup de pouce CEE pompe à chaleur : ce qui change au 11 décembre 2026",
     excerpt: "Un arrêté du 8 décembre 2026 relève la prime Coup de pouce CEE pour les PAC air/eau et géothermiques, en compensation de la fin de MaPrimeRénov' par geste. Montants, conditions et démarches pour en profiter dès janvier 2027.",
