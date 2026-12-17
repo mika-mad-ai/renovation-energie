@@ -131,6 +131,7 @@ import ArticlePrimoAccedantRenovation2026 from './Article-primo-accedant-renovat
 import ArticlePacGrandFroid20262027 from './Article-pompe-a-chaleur-grand-froid-hiver-2026-2027';
 import ArticlePassoiresFgSursisLocationSenatDecembre2026 from './Article-passoires-fg-sursis-location-senat-decembre-2026';
 import ArticleCoupDePouceCeePacNouveauBaremeDecembre2026 from './Article-coup-de-pouce-cee-pac-nouveau-bareme-decembre-2026';
+import ArticleComprendreAuditEnergetique2027 from './Article-comprendre-audit-energetique-scenarios-travaux-2027';
 import './App.css';
 
 function App() {
@@ -296,6 +297,7 @@ function App() {
       <Route path="/blog/pompe-a-chaleur-grand-froid-hiver-2026-2027" element={<ArticlePacGrandFroid20262027 />} />
       <Route path="/blog/passoires-fg-sursis-location-senat-decembre-2026" element={<ArticlePassoiresFgSursisLocationSenatDecembre2026 />} />
       <Route path="/blog/coup-de-pouce-cee-pac-nouveau-bareme-decembre-2026" element={<ArticleCoupDePouceCeePacNouveauBaremeDecembre2026 />} />
+      <Route path="/blog/comprendre-audit-energetique-scenarios-travaux-2027" element={<ArticleComprendreAuditEnergetique2027 />} />
     </Routes>
   );
 }
