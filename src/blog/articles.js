@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026",
+    title: "Dimensionner sa pompe à chaleur : quelle puissance choisir et pourquoi le bilan de déperditions compte",
+    excerpt: "Trop puissante, une PAC fait des cycles courts et s'use plus vite. Comment la puissance se calcule à partir des déperditions, les erreurs fréquentes et les questions à poser avant de signer un devis.",
+    tag: "Chauffage",
+    date: "18 déc. 2026",
+    image: "/blog/dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026.jpg",
+    alt: "Unité extérieure d'une pompe à chaleur air-eau installée le long d'une maison",
+  },
+  {
     slug: "comprendre-audit-energetique-scenarios-travaux-2027",
     title: "Comprendre son audit énergétique : lire les scénarios de travaux et construire son plan de financement en 2027",
     excerpt: "Vous avez reçu un rapport d'audit énergétique et ne savez pas quoi en faire ? Guide pratique pour déchiffrer les scénarios, prioriser les travaux et mobiliser MaPrimeRénov' ampleur, CEE et éco-PTZ en 2027.",
