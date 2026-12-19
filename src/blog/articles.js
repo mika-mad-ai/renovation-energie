@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "lire-comparer-devis-renovation-energetique-mentions-pieges-2026",
+    title: "Lire et comparer un devis de rénovation énergétique : mentions à vérifier et pièges à éviter",
+    excerpt: "RGE, décennale, TVA à 5,5 %, marque et référence du matériel, acompte : la checklist pour décrypter un devis et comparer plusieurs offres à périmètre égal.",
+    tag: "Conseils",
+    date: "19 déc. 2026",
+    image: "/blog/lire-comparer-devis-renovation-energetique-mentions-pieges-2026.jpg",
+    alt: "Propriétaire examinant un devis de travaux de rénovation énergétique",
+  },
+  {
     slug: "dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026",
     title: "Dimensionner sa pompe à chaleur : quelle puissance choisir et pourquoi le bilan de déperditions compte",
     excerpt: "Trop puissante, une PAC fait des cycles courts et s'use plus vite. Comment la puissance se calcule à partir des déperditions, les erreurs fréquentes et les questions à poser avant de signer un devis.",
