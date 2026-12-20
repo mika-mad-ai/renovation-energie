@@ -134,6 +134,7 @@ import ArticleCoupDePouceCeePacNouveauBaremeDecembre2026 from './Article-coup-de
 import ArticleComprendreAuditEnergetique2027 from './Article-comprendre-audit-energetique-scenarios-travaux-2027';
 import ArticleDimensionnerPac2026 from './Article-dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026';
 import ArticleLireComparerDevis2026 from './Article-lire-comparer-devis-renovation-energetique-mentions-pieges-2026';
+import ArticleDesembouage2026 from './Article-desembouage-purge-equilibrage-chauffage-hiver-2026';
 import './App.css';
 
 function App() {
@@ -302,6 +303,7 @@ function App() {
       <Route path="/blog/comprendre-audit-energetique-scenarios-travaux-2027" element={<ArticleComprendreAuditEnergetique2027 />} />
       <Route path="/blog/dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026" element={<ArticleDimensionnerPac2026 />} />
       <Route path="/blog/lire-comparer-devis-renovation-energetique-mentions-pieges-2026" element={<ArticleLireComparerDevis2026 />} />
+      <Route path="/blog/desembouage-purge-equilibrage-chauffage-hiver-2026" element={<ArticleDesembouage2026 />} />
     </Routes>
   );
 }

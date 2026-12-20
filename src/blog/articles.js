@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "desembouage-purge-equilibrage-chauffage-hiver-2026",
+    title: "Radiateurs froids en bas : purge, désembouage ou équilibrage ? Le guide avant de payer un chauffagiste",
+    excerpt: "Radiateur tiède, eau noire à la purge, pièces inégalement chauffées : comment distinguer purge, désembouage et équilibrage, leur coût, et pourquoi c'est une étape clé avant une pompe à chaleur.",
+    tag: "Chauffage",
+    date: "20 déc. 2026",
+    image: "/blog/desembouage-purge-equilibrage-chauffage-hiver-2026.jpg",
+    alt: "Radiateur de chauffage central dans un salon en hiver",
+  },
+  {
     slug: "lire-comparer-devis-renovation-energetique-mentions-pieges-2026",
     title: "Lire et comparer un devis de rénovation énergétique : mentions à vérifier et pièges à éviter",
     excerpt: "RGE, décennale, TVA à 5,5 %, marque et référence du matériel, acompte : la checklist pour décrypter un devis et comparer plusieurs offres à périmètre égal.",
