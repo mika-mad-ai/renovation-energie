@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "puissance-compteur-electrique-pompe-a-chaleur-abonnement-2026",
+    title: "Pompe à chaleur : faut-il augmenter la puissance de son compteur électrique ?",
+    excerpt: "Puissance souscrite, Linky, monophasé ou triphasé : ce qu'il faut vérifier et demander à son fournisseur avant l'installation d'une pompe à chaleur.",
+    tag: "Chauffage",
+    date: "21 déc. 2026",
+    image: "/blog/puissance-compteur-electrique-pompe-a-chaleur-abonnement-2026.jpg",
+    alt: "Pompe à chaleur installée à l'extérieur d'une maison",
+  },
+  {
     slug: "desembouage-purge-equilibrage-chauffage-hiver-2026",
     title: "Radiateurs froids en bas : purge, désembouage ou équilibrage ? Le guide avant de payer un chauffagiste",
     excerpt: "Radiateur tiède, eau noire à la purge, pièces inégalement chauffées : comment distinguer purge, désembouage et équilibrage, leur coût, et pourquoi c'est une étape clé avant une pompe à chaleur.",
