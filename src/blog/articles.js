@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "pret-travaux-action-logement-salaries-renovation-energetique-2026",
+    title: "Prêt travaux Action Logement : 10 000 € à 1,5 % pour rénover quand on est salarié",
+    excerpt: "Salarié du privé et propriétaire occupant ? Conditions, travaux éligibles et démarches du prêt travaux Action Logement, et comment l'articuler avec CEE et éco-PTZ.",
+    tag: "Aides",
+    date: "22 déc. 2026",
+    image: "/blog/pret-travaux-action-logement-salaries-renovation-energetique-2026.jpg",
+    alt: "Financer des travaux de rénovation énergétique avec un prêt à taux réduit",
+  },
+  {
     slug: "puissance-compteur-electrique-pompe-a-chaleur-abonnement-2026",
     title: "Pompe à chaleur : faut-il augmenter la puissance de son compteur électrique ?",
     excerpt: "Puissance souscrite, Linky, monophasé ou triphasé : ce qu'il faut vérifier et demander à son fournisseur avant l'installation d'une pompe à chaleur.",
