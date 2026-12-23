@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "etancheite-a-lair-fuites-d-air-test-infiltrometrie-renovation-2026",
+    title: "Étanchéité à l'air : pourquoi traquer les fuites avant d'isoler votre logement",
+    excerpt: "Joints, trappes, jonctions : où se cachent les fuites d'air, comment les repérer avec un test à la porte soufflante et pourquoi la ventilation reste indispensable.",
+    tag: "Isolation",
+    date: "23 déc. 2026",
+    image: "/blog/etancheite-a-lair-fuites-d-air-test-infiltrometrie-renovation-2026.jpg",
+    alt: "Isolation d'une maison : traquer les fuites d'air pour réduire les pertes de chaleur",
+  },
+  {
     slug: "pret-travaux-action-logement-salaries-renovation-energetique-2026",
     title: "Prêt travaux Action Logement : 10 000 € à 1,5 % pour rénover quand on est salarié",
     excerpt: "Salarié du privé et propriétaire occupant ? Conditions, travaux éligibles et démarches du prêt travaux Action Logement, et comment l'articuler avec CEE et éco-PTZ.",
