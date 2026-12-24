@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "calorifugeage-tuyaux-chauffage-eau-chaude-isolation-reseaux-2026",
+    title: "Calorifugeage : isoler ses tuyaux de chauffage et d'eau chaude pour ne plus perdre de chaleur",
+    excerpt: "Tuyaux en cave, garage ou combles : où isoler, quels isolants choisir, les erreurs de pose à éviter et ce qu'il faut savoir sur les aides.",
+    tag: "Chauffage",
+    date: "24 déc. 2026",
+    image: "/blog/calorifugeage-tuyaux-chauffage-eau-chaude-isolation-reseaux-2026.jpg",
+    alt: "Chauffage : isoler les tuyaux de distribution pour limiter les pertes de chaleur",
+  },
+  {
     slug: "etancheite-a-lair-fuites-d-air-test-infiltrometrie-renovation-2026",
     title: "Étanchéité à l'air : pourquoi traquer les fuites avant d'isoler votre logement",
     excerpt: "Joints, trappes, jonctions : où se cachent les fuites d'air, comment les repérer avec un test à la porte soufflante et pourquoi la ventilation reste indispensable.",

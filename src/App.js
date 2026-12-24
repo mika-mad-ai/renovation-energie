@@ -136,6 +136,7 @@ import ArticleDimensionnerPac2026 from './Article-dimensionner-pompe-a-chaleur-p
 import ArticleLireComparerDevis2026 from './Article-lire-comparer-devis-renovation-energetique-mentions-pieges-2026';
 import ArticleDesembouage2026 from './Article-desembouage-purge-equilibrage-chauffage-hiver-2026';
 import ArticlePuissanceCompteurPac2026 from './Article-puissance-compteur-electrique-pompe-a-chaleur-abonnement-2026';
+import ArticleCalorifugeage2026 from './Article-calorifugeage-tuyaux-chauffage-eau-chaude-isolation-reseaux-2026';
 import ArticleEtancheiteAir2026 from './Article-etancheite-a-lair-fuites-d-air-test-infiltrometrie-renovation-2026';
 import ArticlePretActionLogement2026 from './Article-pret-travaux-action-logement-salaries-renovation-energetique-2026';
 import './App.css';
@@ -310,6 +311,7 @@ function App() {
       <Route path="/blog/puissance-compteur-electrique-pompe-a-chaleur-abonnement-2026" element={<ArticlePuissanceCompteurPac2026 />} />
       <Route path="/blog/pret-travaux-action-logement-salaries-renovation-energetique-2026" element={<ArticlePretActionLogement2026 />} />
       <Route path="/blog/etancheite-a-lair-fuites-d-air-test-infiltrometrie-renovation-2026" element={<ArticleEtancheiteAir2026 />} />
+      <Route path="/blog/calorifugeage-tuyaux-chauffage-eau-chaude-isolation-reseaux-2026" element={<ArticleCalorifugeage2026 />} />
     </Routes>
   );
 }
