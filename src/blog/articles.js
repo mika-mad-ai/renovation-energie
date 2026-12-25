@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "confort-ete-eco-ptz-brasseurs-air-protections-solaires-2027",
+    title: "Confort d'été en 2027 : éco-PTZ, brasseurs d'air et protections solaires, ce qui se prépare",
+    excerpt: "Le budget 2027 ouvre l'éco-PTZ aux brasseurs d'air et protections solaires, et la rénovation d'ampleur doit intégrer la surchauffe. Ce qui est annoncé et ce qui reste à confirmer.",
+    tag: "Aides",
+    date: "25 déc. 2026",
+    image: "/blog/confort-ete-eco-ptz-brasseurs-air-protections-solaires-2027.jpg",
+    alt: "Salon lumineux équipé d'un brasseur d'air au plafond pour rester au frais en été",
+  },
+  {
     slug: "calorifugeage-tuyaux-chauffage-eau-chaude-isolation-reseaux-2026",
     title: "Calorifugeage : isoler ses tuyaux de chauffage et d'eau chaude pour ne plus perdre de chaleur",
     excerpt: "Tuyaux en cave, garage ou combles : où isoler, quels isolants choisir, les erreurs de pose à éviter et ce qu'il faut savoir sur les aides.",
