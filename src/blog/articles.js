@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "ramonage-entretien-chaudiere-obligations-attestation-2026",
+    title: "Ramonage et entretien de chaudière : obligations, fréquence et attestation en 2026",
+    excerpt: "Entretien annuel, ramonage, attestation, amende et assurance : les obligations à respecter pour votre chaudière et comment savoir quand la remplacer.",
+    tag: "Chauffage",
+    date: "26 déc. 2026",
+    image: "/blog/ramonage-entretien-chaudiere-obligations-attestation-2026.jpg",
+    alt: "Chaudière dans une maison, prête pour l'entretien annuel",
+  },
+  {
     slug: "confort-ete-eco-ptz-brasseurs-air-protections-solaires-2027",
     title: "Confort d'été en 2027 : éco-PTZ, brasseurs d'air et protections solaires, ce qui se prépare",
     excerpt: "Le budget 2027 ouvre l'éco-PTZ aux brasseurs d'air et protections solaires, et la rénovation d'ampleur doit intégrer la surchauffe. Ce qui est annoncé et ce qui reste à confirmer.",
