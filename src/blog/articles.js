@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "chauffage-electrique-convecteurs-remplacer-2027",
+    title: "Convecteurs électriques : faut-il les remplacer par une pompe à chaleur ou des radiateurs récents ?",
+    excerpt: "Pourquoi les vieux convecteurs coûtent cher, quelles alternatives (radiateurs récents, PAC air/air, PAC air/eau) et les points à vérifier avant de choisir.",
+    tag: "Chauffage",
+    date: "27 déc. 2026",
+    image: "/blog/chauffage-electrique-convecteurs-remplacer-2027.jpg",
+    alt: "Intérieur d'un logement chauffé à l'électricité",
+  },
+  {
     slug: "ramonage-entretien-chaudiere-obligations-attestation-2026",
     title: "Ramonage et entretien de chaudière : obligations, fréquence et attestation en 2026",
     excerpt: "Entretien annuel, ramonage, attestation, amende et assurance : les obligations à respecter pour votre chaudière et comment savoir quand la remplacer.",
