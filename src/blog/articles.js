@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "validite-dpe-duree-quand-refaire-2026",
+    title: "Validité du DPE : combien de temps est-il valable et quand faut-il le refaire ?",
+    excerpt: "10 ans pour un DPE postérieur à juillet 2021, anciens diagnostics périmés, vente, location, travaux : les règles pour savoir quand refaire votre DPE.",
+    tag: "DPE",
+    date: "28 déc. 2026",
+    image: "/blog/validite-dpe-duree-quand-refaire-2026.jpg",
+    alt: "Étiquette du diagnostic de performance énergétique d'un logement",
+  },
+  {
     slug: "chauffage-electrique-convecteurs-remplacer-2027",
     title: "Convecteurs électriques : faut-il les remplacer par une pompe à chaleur ou des radiateurs récents ?",
     excerpt: "Pourquoi les vieux convecteurs coûtent cher, quelles alternatives (radiateurs récents, PAC air/air, PAC air/eau) et les points à vérifier avant de choisir.",
