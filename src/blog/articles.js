@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "reception-travaux-renovation-energetique-pv-reserves-garanties-2026",
+    title: "Réception des travaux de rénovation énergétique : PV, réserves et garanties, les bons réflexes avant de signer",
+    excerpt: "Procès-verbal, réserves, garantie de parfait achèvement, retenue de garantie de 5 % : comment réceptionner votre chantier sans perdre vos recours.",
+    tag: "Travaux",
+    date: "29 déc. 2026",
+    image: "/blog/reception-travaux-renovation-energetique-pv-reserves-garanties-2026.jpg",
+    alt: "Propriétaire et artisan inspectant ensemble un chantier de rénovation terminé",
+  },
+  {
     slug: "validite-dpe-duree-quand-refaire-2026",
     title: "Validité du DPE : combien de temps est-il valable et quand faut-il le refaire ?",
     excerpt: "10 ans pour un DPE postérieur à juillet 2021, anciens diagnostics périmés, vente, location, travaux : les règles pour savoir quand refaire votre DPE.",
