@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "cop-scop-etas-pompe-a-chaleur-lire-fiche-technique-2026",
+    title: "COP, SCOP, ETAS : lire la fiche technique d'une pompe à chaleur avant de signer le devis",
+    excerpt: "Trois sigles, trois mesures différentes : apprenez à lire la fiche technique d'une pompe à chaleur et à vérifier le seuil d'ETAS qui conditionne les aides.",
+    tag: "Chauffage",
+    date: "30 déc. 2026",
+    image: "/blog/cop-scop-etas-pompe-a-chaleur-lire-fiche-technique-2026.jpg",
+    alt: "Unité extérieure d'une pompe à chaleur air/eau installée sur une maison",
+  },
+  {
     slug: "reception-travaux-renovation-energetique-pv-reserves-garanties-2026",
     title: "Réception des travaux de rénovation énergétique : PV, réserves et garanties, les bons réflexes avant de signer",
     excerpt: "Procès-verbal, réserves, garantie de parfait achèvement, retenue de garantie de 5 % : comment réceptionner votre chantier sans perdre vos recours.",
