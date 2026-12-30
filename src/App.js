@@ -33,6 +33,7 @@ import ArticlePresidentielle2027Renovation from './Article-presidentielle-2027-r
 import ArticleRenovationMaisonAnnees1970 from './Article-renovation-maison-annees-1970-par-ou-commencer';
 import ArticlePacBruitVoisinage2026 from './Article-pompe-a-chaleur-bruit-voisinage-regles-recours-2026';
 import ArticleFenetresRemplacement2026 from './Article-fenetres-remplacement-aides-2026';
+import ArticleCopScopEtas from './Article-cop-scop-etas-pompe-a-chaleur-lire-fiche-technique-2026';
 import ArticleReceptionTravaux from './Article-reception-travaux-renovation-energetique-pv-reserves-garanties-2026';
 import ArticleValiditeDpe from './Article-validite-dpe-duree-quand-refaire-2026';
 import ArticleNouveauCalculDpe2026 from './Article-nouveau-calcul-dpe-2026-reclassement';
@@ -314,6 +315,7 @@ function App() {
       <Route path="/blog/comprendre-audit-energetique-scenarios-travaux-2027" element={<ArticleComprendreAuditEnergetique2027 />} />
       <Route path="/blog/validite-dpe-duree-quand-refaire-2026" element={<ArticleValiditeDpe />} />
       <Route path="/blog/reception-travaux-renovation-energetique-pv-reserves-garanties-2026" element={<ArticleReceptionTravaux />} />
+      <Route path="/blog/cop-scop-etas-pompe-a-chaleur-lire-fiche-technique-2026" element={<ArticleCopScopEtas />} />
       <Route path="/blog/dimensionner-pompe-a-chaleur-puissance-bilan-deperditions-2026" element={<ArticleDimensionnerPac2026 />} />
       <Route path="/blog/lire-comparer-devis-renovation-energetique-mentions-pieges-2026" element={<ArticleLireComparerDevis2026 />} />
       <Route path="/blog/desembouage-purge-equilibrage-chauffage-hiver-2026" element={<ArticleDesembouage2026 />} />
