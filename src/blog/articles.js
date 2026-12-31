@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "pompe-a-chaleur-r32-r290-fluide-frigorigene-1er-janvier-2027",
+    title: "Pompe à chaleur : R32 ou R290 ? Ce que change l'échéance du 1er janvier 2027 pour votre achat",
+    excerpt: "Les PAC neuves au R32 sortent du marché européen pour les petites puissances au 1er janvier 2027 : votre installation existante, le R290 et les questions à poser avant de signer.",
+    tag: "Chauffage",
+    date: "31 déc. 2026",
+    image: "/blog/pompe-a-chaleur-r32-r290-fluide-frigorigene-1er-janvier-2027.jpg",
+    alt: "Unité extérieure d'une pompe à chaleur installée à l'extérieur d'une maison",
+  },
+  {
     slug: "cop-scop-etas-pompe-a-chaleur-lire-fiche-technique-2026",
     title: "COP, SCOP, ETAS : lire la fiche technique d'une pompe à chaleur avant de signer le devis",
     excerpt: "Trois sigles, trois mesures différentes : apprenez à lire la fiche technique d'une pompe à chaleur et à vérifier le seuil d'ETAS qui conditionne les aides.",
