@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "porte-d-entree-isolation-remplacer-ud-tva-2027",
+    title: "Porte d'entrée : l'isoler ou la remplacer ? Coefficient Ud, TVA et aides en 2027",
+    excerpt: "Joints, seuil, Ud : comment décider entre isoler et remplacer sa porte d'entrée, et ce qu'il faut vérifier côté TVA réduite et aides.",
+    tag: "Isolation",
+    date: "1 janv. 2027",
+    image: "/blog/porte-d-entree-isolation-remplacer-ud-tva-2027.jpg",
+    alt: "Porte d'entrée d'une maison",
+  },
+  {
     slug: "pompe-a-chaleur-r32-r290-fluide-frigorigene-1er-janvier-2027",
     title: "Pompe à chaleur : R32 ou R290 ? Ce que change l'échéance du 1er janvier 2027 pour votre achat",
     excerpt: "Les PAC neuves au R32 sortent du marché européen pour les petites puissances au 1er janvier 2027 : votre installation existante, le R290 et les questions à poser avant de signer.",

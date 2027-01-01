@@ -73,6 +73,14 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- Article : porte d'entrée -->
+  <url>
+    <loc>https://renohab.fr/blog/porte-d-entree-isolation-remplacer-ud-tva-2027</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <!-- Article : valorisation immobilière & rénovation énergétique -->
   <url>
     <loc>https://renohab.fr/blog/valorisation-immobiliere-renovation-energetique</loc>

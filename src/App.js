@@ -8,6 +8,7 @@ import Simulateur from './Simulateur';
 import LandingPAC from './pompe-a-chaleur';
 import LandingPACV2 from './pompe-a-chaleur.v2';
 import ProductPage from './ProductPage';
+import ArticlePorteEntreeIsolation2027 from './Article-porte-d-entree-isolation-remplacer-ud-tva-2027';
 import ArticleValorisationImmobiliere from './Article-valorisation-immobiliere';
 import ArticlePompeAChaleurAirEau from './Article-pompe-a-chaleur-air-eau-prix-aides-2026';
 import ArticleCaniculeClimatisation from './Article-canicule-aides-climatisation-2026';
@@ -188,6 +189,7 @@ function App() {
       <Route path="/pompe-a-chaleur" element={<LandingPACV2 />} />
       <Route path="/pompe-a-chaleur-classique" element={<LandingPAC />} />
       <Route path="/pompe-a-chaleur/:slug" element={<ProductPage />} />
+      <Route path="/blog/porte-d-entree-isolation-remplacer-ud-tva-2027" element={<ArticlePorteEntreeIsolation2027 />} />
       <Route path="/blog/valorisation-immobiliere-renovation-energetique" element={<ArticleValorisationImmobiliere />} />
       <Route path="/blog/pompe-a-chaleur-air-eau-prix-aides-2026" element={<ArticlePompeAChaleurAirEau />} />
       <Route path="/blog/canicule-aides-climatisation-2026" element={<ArticleCaniculeClimatisation />} />
