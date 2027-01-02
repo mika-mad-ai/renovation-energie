@@ -18,6 +18,15 @@
 
 export const ARTICLES = [
   {
+    slug: "veranda-renovation-energetique-declaration-taxes-chauffage-2027",
+    title: "Véranda : déclaration, taxes et chauffage, ce qu'il faut savoir avant de se lancer en 2027",
+    excerpt: "Déclaration préalable ou permis, taxe d'aménagement, taxe foncière, chauffage et confort d'été : les points à vérifier avant de construire une véranda.",
+    tag: "Bâti",
+    date: "2 janv. 2027",
+    image: "/blog/veranda-renovation-energetique-declaration-taxes-chauffage-2027.jpg",
+    alt: "Véranda accolée à une maison",
+  },
+  {
     slug: "porte-d-entree-isolation-remplacer-ud-tva-2027",
     title: "Porte d'entrée : l'isoler ou la remplacer ? Coefficient Ud, TVA et aides en 2027",
     excerpt: "Joints, seuil, Ud : comment décider entre isoler et remplacer sa porte d'entrée, et ce qu'il faut vérifier côté TVA réduite et aides.",
